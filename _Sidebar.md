@@ -1,3 +1,3 @@
 Modelo Conceptual
-*opcion 1
+* opcion 1
 ----
