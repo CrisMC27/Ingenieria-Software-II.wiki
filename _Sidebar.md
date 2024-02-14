@@ -1,6 +1,12 @@
 Modelo Conceptual
-* opcion 1
+* Enunciado del proyecto
+* Modelo Conceptual
 ----
-Modelo Conceptual
-* opcion 1
+Análisis
+* [Requerimientos] (Requerimientos) 
+* Casos de uso
+* Historias de usuario
+----
+Diseño UML
+* Diseño UML de la solución
 ----
