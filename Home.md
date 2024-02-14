@@ -1,1 +1,4 @@
-test
+| Integrantes| Correo| Rol|
+|----|----|----|
+| Cristian Martinez| cmartinezc7@ucentral.edu.co| Desarrollador|
+| Sergio Vergara Vega| svergarav@ucentral.edu.co| Desarrollador
