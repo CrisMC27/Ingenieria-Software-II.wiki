@@ -2,7 +2,7 @@
 
 
 | Concepto | Descripción | Observación |
-| ---- | ---- | ---- | ---- |
+| ---- | ---- | ---- |
 | Clientes | Representa a las personas dueñas de tarjetas de crédito | N/A |
 | Tarjetas | Representa las tarjetas de los clientes | N/A |
 | Solicitudes | Representa los datos del formulario | N/A |
