@@ -26,12 +26,12 @@ deberá ajustar la información de la misma.
 
 Con toda esta información, banco DANDO quisiera que el sistema le permita hacer:
 
-> 1.  Solicitudes de Tarjeta de Crédito
-> 2.  Búsqueda de Clientes por Número de Tarjeta
-> 3.  Registro de las Compras Realizadas con la tarjeta
-> 4.  Calcular los interés
-> 5.  Búsqueda de Reportes de Uso de la Tarjeta
-> 5.  Pagos a la Tarjeta mediante PSE
+ 1.  Solicitudes de Tarjeta de Crédito
+ 2.  Búsqueda de Clientes por Número de Tarjeta
+ 3.  Registro de las Compras Realizadas con la tarjeta
+ 4.  Calcular los interés
+ 5.  Búsqueda de Reportes de Uso de la Tarjeta
+ 5.  Pagos a la Tarjeta mediante PSE
 
 
 
