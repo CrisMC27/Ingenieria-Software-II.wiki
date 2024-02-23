@@ -9,8 +9,6 @@
 | Empleados | Representa a los empleados del banco | N/A |
 
 
-![class-diagram](https://github.com/CrisMC27/Ingeneria-Software-II/assets/159973294/8d76d045-668b-49ad-aa0a-cd1221e3ae52)
-
 
 | Concepto | Descripción | Observación |
 | ---- | ---- | ---- |
