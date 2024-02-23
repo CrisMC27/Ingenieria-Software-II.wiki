@@ -8,7 +8,7 @@
 | Solicitudes | Representa los datos del formulario | N/A |
 | Empleados | Representa a los empleados del banco | N/A |
 
-![class-diagram (3)](https://github.com/CrisMC27/Ingeneria-Software-II/assets/159973294/00fbc9e2-36d6-4f2c-941e-2714bc010dc7)
+![class-diagram (4)](https://github.com/CrisMC27/Ingeneria-Software-II/assets/159973294/276af558-50b2-4b7e-92bf-1960cb91b356)
 
 | Concepto | Descripción | Observación |
 | ---- | ---- | ---- |
