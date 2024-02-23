@@ -24,7 +24,7 @@ El cliente puede realizar un pago a la tarjeta, para este se usa PSE y de manera
 dispondrá un servicio para que sea usado por esta plataforma. Al momento de hacer el pago se
 deberá ajustar la información de la misma.
 
-Con toda esta información, banco DANDO quisiera que el sistema le permita hacer:
+Con toda esta información, Lorenzo quisiera que el sistema le permita hacer:
 
  1.  Solicitudes de Tarjeta de Crédito
  2.  Búsqueda de Clientes por Número de Tarjeta
