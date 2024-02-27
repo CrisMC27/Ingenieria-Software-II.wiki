@@ -1,5 +1,4 @@
-![Banco](https://github.com/CrisMC27/Ingeneria-Software-II/assets/159270154/9582c370-41b5-470b-9aed-bd7aecea533d)
-
+![class-diagram](https://github.com/CrisMC27/Ingeneria-Software-II/assets/159270154/b2d99a19-bae4-4deb-b385-1745c29cbbf7)
 
 | Concepto | Descripción | Observación |
 | ---- | ---- | ---- |
