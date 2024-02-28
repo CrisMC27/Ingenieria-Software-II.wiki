@@ -1,3 +1,2 @@
-| Código| Descripción| Rol| Usuario Funcional|
+| Código| Nombre| Descripción| Responsable|
 |----|----|----|----|
-| RQ-01|
