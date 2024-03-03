@@ -8,4 +8,4 @@
 | RQ-06| El sistema debe calcular el pago mínimo del mes en curso, la fecha de corte debe ser el 20 de cada mes y la fecha máxima de pago es hasta el 3 del mes siguiente.| Cliente| |
 | RQ-07| El cliente debe puede elegir el número de cuotas que se puede diferir una compra que es de máximo 36 y mínimo de 1.| Cliente| |
 | RQ-08| El sistema debe generar y proporcionar a los clientes un resumen detallado de sus compras con el fin de que pueda visualizar las compras que ha realizado, estas se deben registrar de manera automática disponiendo de un servicio.| Cliente| |
-| RQ-09| El cliente puede realizar pagos y abonos a la tarjeta mediante PSE debe solicitar: número de tarjeta y valor a pagar a través de un servicio y al momento de realizar el pago el sistema debe ajustar la siguiente información: Saldo disponible.| Cliente| |
+| RQ-09| El cliente puede realizar pagos y abonos a la tarjeta mediante PSE debe solicitar: número de tarjeta y valor a pagar a través de un servicio y al momento de realizar el pago el sistema debe ajustar la siguiente información: Saldo disponible y Saldo pendiente.| Cliente| |
