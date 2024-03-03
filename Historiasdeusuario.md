@@ -7,6 +7,6 @@
 | [HU005](HU005)| Asignar el cupo de tarjeta| Como cliente, quiero que el sistema asigne un cupo de tarjeta basado en mi salario y gastos mensuales. El cupo máximo es el 150% del salario y el mínimo es el 50%.| |
 | [HU006](HU006)| Calcular intereses mensuales| Como cliente, quiero que el sistema calcule los intereses mensuales para compras a más de 3 cuotas (1.2% mensual sobre el saldo pendiente).| |
 | [HU007](HU007)| Calcular pago mínimo| Como cliente, quiero que el sistema calcule el pago mínimo del mes actual, con fecha de corte el 20 y fecha máxima de pago el 3 del mes siguiente.| |
-| [HU008](HU008)| Seleccionar número de cuotas| Como cliente, quiero poder elegir el número de cuotas para diferir una compra, entre 1 y 36 cuotas.| |
+| [HU008](HU008)| Seleccionar número de cuotas| Como cliente, quiero poder elegir el número de cuotas para diferir una compra, entre 1 o 36 cuotas.| |
 | [HU009](HU009)| Ver información de compras| Como cliente, quiero que el sistema genere un resumen detallado de mis compras para visualizarlas fácilmente.| |
 | [HU010](HU010)| Realizar pagos y abonos mediante PSE| Como cliente, quiero poder realizar pagos y abonos a la tarjeta mediante PSE proporcionando el número de tarjeta y el valor a pagar| |
