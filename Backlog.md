@@ -1,5 +1,6 @@
-| Código| Nombre| valor| Sprint1|Sprint2|Sprint3|
+| Código| Nombre| PHU| Sprint1|Sprint2|Sprint3|
 |----|----|----|----|----|----|
+| [HU000](HU000)| Crear Inicio|5 | | | |
 | [HU001](HU001)| Crear Formulario|5 | | | |
 | [HU002](HU002)| Iniciar sesión|5 | | | |
 | [HU003](HU003)| Aprobar/Rechazar solicitud| 13| | | |
