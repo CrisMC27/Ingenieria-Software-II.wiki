@@ -1,4 +1,4 @@
-| Código| Nombre| valor| Responsable|
+| Código| Nombre| valor| Sprint1|Sprint2|Sprint3|
 |----|----|----|----|
 | [HU001](HU001)| Crear Formulario|5 | |
 | [HU002](HU002)| Iniciar sesión|5 | |
