@@ -10,4 +10,4 @@
 | [HU08](HU08)| Calcular pago mínimo| Como cliente, quiero que el sistema calcule el pago mínimo del mes actual.| |
 | [HU09](HU09)| Seleccionar número de cuotas| Como cliente, quiero poder elegir el número de cuotas para diferir una compra.| |
 | [HU10](HU10)| Ver información de compras| Como cliente, quiero que el sistema genere un resumen detallado de mis compras para visualizarlas fácilmente.| |
-| [HU11](HU011)| Realizar pagos y abonos mediante PSE| Como cliente, quiero poder realizar pagos y abonos a la tarjeta mediante PSE.| |
+| [HU11](HU11)| Realizar pagos y abonos mediante PSE| Como cliente, quiero poder realizar pagos y abonos a la tarjeta mediante PSE.| |
