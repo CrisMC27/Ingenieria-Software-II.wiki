@@ -1,9 +1,9 @@
 | Código| Nombre| Descripción| Responsable|
 |----|----|----|----|
 |HU001| Pantalla de inicio | Como solicitante quiero solicitar una tarjeta de crédito y como empelado del banco quiero iniciar sesión para aprobar las solicitudes | |
-| [HU001](HU001)| Crear Formulario| Como solicitante quiero diligenciar y enviar un formulario para poder solicitar una tarjeta de crédito| |
-| [HU002](HU002)| Iniciar sesión| Como empleado del banco quiero iniciar sesión para poder aprobar o rechazar solicitudes de tarjetas de crédito| |
-| [HU003](HU003)| Aprobar/Rechazar solicitud| Como empleado del banco quiero poder aprobar o rechazar solicitudes, según la información que ha diligenciado el solicitante| |
+| [HU002](HU001)| Crear Formulario| Como solicitante quiero diligenciar y enviar un formulario para poder solicitar una tarjeta de crédito| |
+| [HU003](HU002)| Iniciar sesión| Como empleado del banco quiero iniciar sesión para poder aprobar o rechazar solicitudes de tarjetas de crédito| |
+| [HU004](HU003)| Aprobar/Rechazar solicitud| Como empleado del banco quiero poder aprobar o rechazar solicitudes, según la información que ha diligenciado el solicitante| |
 | [HU004](HU004)| Generar numero de tarjeta| Como cliente, quiero que el sistema genere un número de tarjeta y fecha de vencimiento.| |
 | [HU005](HU005)| Asignar el cupo de tarjeta| Como cliente, quiero que el sistema asigne un cupo de tarjeta basado en mi salario y gastos mensuales.| |
 | [HU006](HU006)| Calcular intereses mensuales| Como cliente, quiero que el sistema calcule los intereses mensuales para compras a más de 3 cuotas.| |
