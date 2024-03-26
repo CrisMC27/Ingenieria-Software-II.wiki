@@ -1,7 +1,7 @@
 | Código| Nombre| Descripción| Responsable|
 |----|----|----|----|
 |HU001| Pantalla de inicio | Como solicitante quiero solicitar una tarjeta de crédito y como empelado del banco quiero iniciar sesión para aprobar las solicitudes | |
-| [HU002](HU001)| Crear Formulario| Como solicitante quiero diligenciar y enviar un formulario para poder solicitar una tarjeta de crédito| |
+| [HU002](HU02)| Crear Formulario| Como solicitante quiero diligenciar y enviar un formulario para poder solicitar una tarjeta de crédito| |
 | [HU003](HU002)| Iniciar sesión| Como empleado del banco quiero iniciar sesión para poder aprobar o rechazar solicitudes de tarjetas de crédito| |
 | HU004| Visualización de solicitudes| Como empleado del banco quiero visualizar las solicitudes que ingresan para poder aprobarlas o rechazarlas| |
 | [HU005](HU003)| Aprobar/Rechazar solicitud| Como empleado del banco quiero poder aprobar o rechazar solicitudes, según la información que ha diligenciado el solicitante| |
