@@ -1,13 +1,13 @@
 | Código| Nombre| PHU| Sprint1|Sprint2|Sprint3|
 |----|----|----|----|----|----|
-| [HU000](HU000)| Crear Inicio|5 | | | |
-| [HU001](HU001)| Crear Formulario|5 | | | |
-| [HU002](HU002)| Iniciar sesión|5 | | | |
-| [HU003](HU003)| Aprobar/Rechazar solicitud| 13| | | |
-| [HU004](HU004)| Generar numero de tarjeta|3 | | | |
-| [HU005](HU005)| Asignar el cupo de tarjeta|3 | | | |
-| [HU006](HU006)| Calcular intereses mensuales|3 | | | |
-| [HU007](HU007)| Calcular pago mínimo| 3| | | |
-| [HU008](HU008)| Seleccionar número de cuotas|5 | | | |
-| [HU009](HU009)| Ver información de compras|5 | | | |
-| [HU010](HU010)| Realizar pagos y abonos mediante PSE|8 | | | |
+| [HU01](HU01)| Crear Inicio|3 | | | |
+| [HU02](HU02)| Crear Formulario|5 | | | |
+| [HU03](HU03)| Iniciar sesión|5 | | | |
+| [HU04](HU04)| Visualización de solicitudes|3 | | | |
+| [HU05](HU05)| Aprobar/Rechazar solicitud|8 | | | |
+| [HU06](HU06)| Visualizar información de tarjeta|5 | | | |
+| [HU07](HU07)| Calcular intereses mensuales|3 | | | |
+| [HU08](HU08)| Calcular pago mínimo|3 | | | |
+| [HU09](HU09)| Seleccionar número de cuotas|3 | | | |
+| [HU10](HU10)| Ver información de compras|5 | | | |
+| [HU11](HU11)| Realizar pagos y abonos mediante PSE|5 | | | |
