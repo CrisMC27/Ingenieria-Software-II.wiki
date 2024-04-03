@@ -1,6 +1,6 @@
 | Código| Nombre| PHU| Sprint1|Sprint2|Sprint3|
 |----|----|----|----|----|----|
-| [HU01](HU01)| Crear Inicio|3 |  | | |
+| [HU01](HU01)| Página de inicio|3 |  | | |
 | [HU02](HU02)| Crear Formulario|5 |  x| | |
 | [HU03](HU03)| Iniciar sesión|5 |  | | |
 | [HU04](HU04)| Visualización de solicitudes|3 |x  | | |
