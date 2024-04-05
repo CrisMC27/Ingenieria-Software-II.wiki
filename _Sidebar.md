@@ -10,6 +10,6 @@ Análisis
 Diseño UML
 * [Diseño UML de la solución](DiseñoUMLdelasolución)
 ----
-Sprint 1
-* [Dailys](Dailys)
+Dailys
+* [Sprint 1](Sprint 1)
 
