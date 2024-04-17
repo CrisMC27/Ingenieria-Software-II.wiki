@@ -5,4 +5,5 @@
 | 3|09/04/2024 - 8:30 pm | [Daily.pdf](https://github.com/CrisMC27/Ingeneria-Software-II/files/14925858/Daily.pdf)|
 | 4|11/04/2024 - 8:20 pm |[Daily.docx.pdf](https://github.com/CrisMC27/Ingeneria-Software-II/files/14985200/Daily.docx.pdf)|
 | 5|13/04/2024 - ||
-| 6|16/04/2024 - ||
+| 6|16/04/2024 - |[Daily.docx.pdf](https://github.com/CrisMC27/Ingeneria-Software-II/files/15004576/Daily.docx.pdf)|
+
