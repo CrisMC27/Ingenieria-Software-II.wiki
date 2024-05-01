@@ -15,4 +15,5 @@ Sprint 1
 ----
 Sprint 2
 * [Dailys](Dailys2)
+* [Planning Sprint 2](Planning Sprint 2)
 
