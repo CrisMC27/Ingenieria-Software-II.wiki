@@ -12,4 +12,7 @@ Diseño UML
 ----
 Sprint 1
 * [Dailys](Dailys)
+----
+Sprint 2
+* [Dailys](Dailys2)
 
