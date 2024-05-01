@@ -3,7 +3,7 @@
 | [HU01](HU01)| Página de inicio|3 |  | | |
 | [HU02](HU02)| Formulario para proceso de solicitud deTarjeta|5 |  x| | |
 | [HU03](HU03)| Iniciar sesión|5 |  |x | |
-| [HU04](HU04)| Visualización de solicitudes|3 | | | |
+| [HU04](HU04)| Visualización de solicitudes|3 |x | | |
 | [HU05](HU05)| Aprobar/Rechazar solicitud|8 | | | |
 | [HU06](HU06)| Visualizar información de tarjeta|5 | |x | |
 | [HU07](HU07)| Calcular intereses mensuales|3 | | | |
