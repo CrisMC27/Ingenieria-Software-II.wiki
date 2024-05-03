@@ -1,3 +1,4 @@
 | N°| Fecha - Hora| Evidencia|
 |----|----|----|
 | 1|30/04/2024 - 8:25 pm |[Daily.docx.pdf](https://github.com/CrisMC27/Ingeneria-Software-II/files/15172741/Daily.docx.pdf)|
+| 2|2/05/2024 - 8:35 pm  |[Daily.pdf](https://github.com/CrisMC27/Ingeneria-Software-II/files/15195503/Daily.pdf)|
